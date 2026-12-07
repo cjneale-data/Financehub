@@ -1,0 +1,23 @@
+# 2026 tax parameters. VERIFY each January against IRS and your state revenue department; scenarios cite this file.
+# Federal: IRS Rev. Proc. 2025-32 (post-OBBBA, TCJA rates permanent).
+year: 2026
+federal:
+  standard_deduction: {single: 16100, mfj: 32200, hoh: 24150}
+  brackets:   # [upper bound of bracket, rate]; null = no upper bound
+    single: [[12400, 0.10], [50400, 0.12], [105700, 0.22], [201775, 0.24], [256225, 0.32], [640600, 0.35], [null, 0.37]]
+    mfj:    [[24800, 0.10], [100800, 0.12], [211400, 0.22], [403550, 0.24], [512450, 0.32], [768700, 0.35], [null, 0.37]]
+    hoh:    [[17700, 0.10], [67450, 0.12], [105700, 0.22], [201750, 0.24], [256200, 0.32], [640600, 0.35], [null, 0.37]]
+fica:
+  social_security_rate: 0.062
+  social_security_wage_base: 184500
+  medicare_rate: 0.0145
+  additional_medicare_rate: 0.009
+  additional_medicare_threshold: {single: 200000, mfj: 250000, hoh: 200000}
+state:   # flat-tax states: add yours as  XX: {flat_rate: ..., standard_deduction: {single: ..., mfj: ..., hoh: ...}}
+  NC: {flat_rate: 0.0399, standard_deduction: {single: 12750, mfj: 25500, hoh: 19125}}
+limits:
+  k401_employee: 24500
+  k401_catchup_50: 8000
+  ira: 7500
+  hsa_self: 4400
+  hsa_family: 8750

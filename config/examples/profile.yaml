@@ -1,0 +1,16 @@
+# Personal planning inputs used by retirement, tax and job-offer scenarios. Copy to config/profile.yaml.
+# All numbers below are EXAMPLES - replace them with yours.
+birth_year: 1990
+state: null                 # two-letter code, e.g. NC. Needs a row under `state:` in config/tax_2026.yaml
+filing_status: single       # single | mfj | hoh
+retirement_age: 65
+life_expectancy: 92
+gross_salary: 85000         # annual, before tax
+pay_frequency: biweekly
+employer_401k_match:
+  pct_matched: 0.5          # 0.5 = employer adds 50 cents per dollar you put in
+  up_to_pct_of_salary: 0.06 # ...on the first 6% of salary
+current_401k_contribution_pct: 0.06
+risk_tolerance: moderate    # conservative | moderate | aggressive
+expected_return_real: 0.05  # after inflation
+inflation: 0.03

@@ -1,0 +1,10 @@
+# Local app settings. Copy to config/app.yaml (gitignored) and edit.
+app_name: "My Finances"          # shown in the browser tab, the sidebar and your phone's home screen
+chat_model: sonnet               # model for the in-app Ask chat (uses your local Claude login)
+# Hostnames the app answers to besides 127.0.0.1/localhost. Add your PC's private Tailscale name
+# (Tailscale admin console -> Machines) to open the app from your phone. Keep it private.
+allowed_hosts: []
+#  - mypc.tail1234.ts.net
+# Payees that are transfers to your own savings/investment accounts that aren't connected (count as saving,
+# not spending). Common brokerages are already included.
+savings_destinations: []

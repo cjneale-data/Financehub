@@ -1,0 +1,16 @@
+# Monthly budget in dollars. Copy to config/budget.yaml, or let the app build one: Budget page -> edit,
+# or ask Claude "propose a budget from my last 12 months".
+# variability: fixed (same every month) | flexible (varies) | non_monthly (lumpy; set rollover: true to save up)
+income:
+  Paychecks: 5200
+expenses:
+  Mortgage: {amount: 1600, variability: fixed}
+  Groceries: {amount: 600, variability: flexible}
+  Restaurants & Bars: {amount: 250, variability: flexible}
+  Gas & Electric: {amount: 160, variability: flexible}
+  Internet & Cable: {amount: 70, variability: fixed}
+  Phone: {amount: 60, variability: fixed}
+  Gas: {amount: 150, variability: flexible}
+  Shopping: {amount: 200, variability: flexible}
+  Auto Maintenance: {amount: 75, variability: non_monthly, rollover: true}
+  Travel & Vacation: {amount: 200, variability: non_monthly, rollover: true}

@@ -1,0 +1,109 @@
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/jetbrains-mono";
+@import "tailwindcss";
+
+/* Design tokens. Light and dark are each chosen steps, not an automatic inversion. */
+:root {
+  --bg: #f6f5f2;
+  --surface: #fcfcfb;
+  --surface-2: #f0efeb;
+  --line: #e6e5e1;
+  --line-strong: #d6d5d0;
+  --ink: #0b0b0b;
+  --ink-2: #52514e;
+  --ink-3: #8a8984;
+  --accent: #2a78d6;
+  --accent-soft: #e3eefb;
+  --orange: #eb6834;
+  --aqua: #1baf7a;
+  --good: #0ca30c;
+  --good-soft: #e5f5e5;
+  --warn: #b87d00;
+  --warn-soft: #fdf3dc;
+  --crit: #d03b3b;
+  --crit-soft: #fbe9e9;
+  --band: rgba(42, 120, 214, 0.14);
+  --shadow: 0 1px 2px rgba(20, 20, 19, 0.04), 0 4px 16px rgba(20, 20, 19, 0.04);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141413;
+    --surface: #1c1c1b;
+    --surface-2: #252524;
+    --line: #2e2e2c;
+    --line-strong: #3a3a38;
+    --ink: #f3f2ee;
+    --ink-2: #b4b3ae;
+    --ink-3: #7d7c78;
+    --accent: #5b9ae6;
+    --accent-soft: #1d2b3d;
+    --orange: #f08a5d;
+    --aqua: #3cc493;
+    --good: #4cc24c;
+    --good-soft: #17301a;
+    --warn: #f0b93a;
+    --warn-soft: #3a2f14;
+    --crit: #ee6b6b;
+    --crit-soft: #3d1c1c;
+    --band: rgba(91, 154, 230, 0.18);
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-crit: var(--crit);
+  --color-crit-soft: var(--crit-soft);
+}
+
+html, body, #root { height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+@layer components {
+.num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum", "cv11"; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); min-width: 0; }
+.label { font-size: 12px; font-weight: 500; color: var(--ink-3); letter-spacing: 0.01em; }
+.btn { display: inline-flex; white-space: nowrap; flex-shrink: 0; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 10px;
+  font-size: 13px; font-weight: 550; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  transition: background .15s, border-color .15s; }
+.btn:hover { background: var(--surface-2); }
+.btn-primary { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.btn-primary:hover { background: var(--ink-2); }
+.btn:disabled { opacity: .45; pointer-events: none; }
+.input { height: 36px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface);
+  color: var(--ink); font-size: 14px; outline: none; width: 100%; }
+.input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.kbd { font-family: var(--font-mono); font-size: 11px; padding: 1px 5px; border-radius: 5px; border: 1px solid var(--line-strong);
+  color: var(--ink-2); background: var(--surface-2); }
+.fade-in { animation: fade .18s ease-out; }
+@keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.skeleton { background: linear-gradient(90deg, var(--surface-2), var(--line), var(--surface-2)); background-size: 200% 100%;
+  animation: shimmer 1.2s infinite; border-radius: 8px; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+}
+.recharts-wrapper *:focus { outline: none; }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }

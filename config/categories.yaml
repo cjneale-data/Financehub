@@ -1,0 +1,106 @@
+# Categories (Monarch-compatible names). kind: income|expense|transfer (transfers never count as spending)
+- group: Income
+  kind: income
+  categories:
+  - Paychecks
+  - Interest
+  - Business Income
+  - Other Income
+- group: Gifts & Donations
+  kind: expense
+  categories:
+  - Charity
+  - Gifts
+- group: Auto & Transport
+  kind: expense
+  categories:
+  - Auto Payment
+  - Public Transit
+  - Gas
+  - Auto Maintenance
+  - Parking & Tolls
+  - Taxi & Ride Shares
+- group: Housing
+  kind: expense
+  categories:
+  - Mortgage
+  - Rent
+  - Home Improvement
+- group: Bills & Utilities
+  kind: expense
+  categories:
+  - Garbage
+  - Water
+  - Gas & Electric
+  - Internet & Cable
+  - Phone
+- group: Food & Dining
+  kind: expense
+  categories:
+  - Groceries
+  - Restaurants & Bars
+  - Coffee Shops
+- group: Travel & Lifestyle
+  kind: expense
+  categories:
+  - Travel & Vacation
+  - Entertainment & Recreation
+  - Personal
+  - Pets
+  - Fun Money
+- group: Shopping
+  kind: expense
+  categories:
+  - Shopping
+  - Clothing
+  - Furniture & Housewares
+  - Electronics
+- group: Children
+  kind: expense
+  categories:
+  - Child Care
+  - Child Activities
+- group: Education
+  kind: expense
+  categories:
+  - Student Loans
+  - Education
+- group: Health & Wellness
+  kind: expense
+  categories:
+  - Medical
+  - Dentist
+  - Fitness
+- group: Financial
+  kind: expense
+  categories:
+  - Loan Repayment
+  - Financial & Legal Services
+  - Financial Fees
+  - Cash & ATM
+  - Insurance
+  - Taxes
+  - IRA
+- group: Other
+  kind: expense
+  categories:
+  - Uncategorized
+  - Check
+  - Miscellaneous
+- group: Business
+  kind: expense
+  categories:
+  - Advertising & Promotion
+  - Business Utilities & Communication
+  - Employee Wages & Contract Labor
+  - Business Travel & Meals
+  - Business Auto Expenses
+  - Office Supplies & Expenses
+  - Office Rent
+  - Postage & Shipping
+- group: Transfers
+  kind: transfer
+  categories:
+  - Transfer
+  - Credit Card Payment
+  - Balance Adjustments

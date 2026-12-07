@@ -1,0 +1,26 @@
+# Things with no live bank feed: homes, cars, offline accounts, mortgages. Copy to config/manual_assets.yaml,
+# then run `python -m finance assets`. Values are the FULL value; `ownership` (0-1) is your share.
+# Update `as_of` whenever you change a value - each date becomes a point in your net-worth history.
+assets:
+- id: manual:home
+  name: Home
+  type: property
+  value: 350000
+  ownership: 1.0
+  as_of: '2026-01-01'
+  source: Zillow / lender estimate
+- id: manual:car
+  name: Car
+  type: vehicle
+  value: 18000
+  as_of: '2026-01-01'
+liabilities:
+- id: manual:mortgage
+  name: Mortgage
+  type: mortgage
+  balance: 280000       # current principal
+  rate: 0.065
+  payment: 2100         # monthly, as drafted (P&I + escrow)
+  years_remaining: 27
+  ownership: 1.0
+  as_of: '2026-01-01'

@@ -1,0 +1,13 @@
+[project]
+name = "finance"
+version = "0.1.0"
+description = "Local-only personal finance hub: aggregation, budgeting, forecasting, planning, with Claude as analyst"
+requires-python = ">=3.11"
+dependencies = ["httpx", "pydantic", "pandas", "numpy", "pyyaml", "keyring", "ofxparse", "cryptography", "pillow",
+                "fastapi", "uvicorn", "python-multipart", "mcp[cli]>=2.3", "claude-agent-sdk", "streamlit", "plotly"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

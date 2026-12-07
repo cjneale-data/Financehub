@@ -1,0 +1,12 @@
+# CSV layouts for files dropped in ./inbox. OFX/QFX files need no config. Copy to config/importers.yaml.
+- match: monarch*transactions*.csv      # Monarch Money export (Settings -> Data -> Download transactions)
+  monarch_export: true
+- match: mybank*checking*.csv           # filename pattern of your bank's CSV download
+  account: mybank-checking              # short id you choose
+  name: MyBank Checking
+  institution: MyBank
+  type: depository
+  date: Date                            # column names in the CSV
+  amount: Amount
+  description: Description
+  date_format: '%m/%d/%Y'

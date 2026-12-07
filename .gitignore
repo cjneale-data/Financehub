@@ -1,0 +1,34 @@
+# ======================================================================
+#  PRIVATE - never committed. Everything personal lives in these paths:
+#    data/            your database, receipts, backups, logs, chat history
+#    config/*.yaml    your settings, budget, goals, assets, rules
+#    inbox/ reports/  bank downloads and generated reports
+#    CLAUDE.local.md  personal notes for Claude about your situation
+# ======================================================================
+data/
+inbox/
+reports/
+CLAUDE.local.md
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.enc
+.env
+.env.*
+
+# Personal config: ignore every YAML in config/ except the shared, non-personal ones below.
+# Examples to copy from live in config/examples/ (python -m finance init copies them for you).
+config/*.yaml
+!config/categories.yaml
+!config/tax_*.yaml
+
+# Tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+ruvector.db
+.claude/settings.local.json
+web/node_modules/
+web/dist/

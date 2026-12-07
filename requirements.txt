@@ -1,0 +1,17 @@
+httpx
+pydantic
+pandas
+numpy
+pyyaml
+keyring
+ofxparse
+cryptography
+pillow
+fastapi
+uvicorn
+python-multipart
+mcp[cli]>=2.3
+claude-agent-sdk
+streamlit
+plotly
+pytest

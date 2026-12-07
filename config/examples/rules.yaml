@@ -1,0 +1,28 @@
+# Categorization rules: regex on the transaction description/payee, first match wins. Copy to config/rules.yaml.
+# Add your own with: python -m finance add-rule "<regex>" "<Category>"   (or ask Claude to propose them)
+- match: payroll|direct dep|dir dep
+  category: Paychecks
+- match: interest (paid|earned)|intrst
+  category: Interest
+- match: autopay|payment thank you|online payment.*card|crd pmt|epay
+  category: Credit Card Payment
+  transfer: true
+- match: fidelity|vanguard|schwab|robinhood|betterment|wealthfront
+  category: Transfer
+  transfer: true
+- match: atm withdrawal|atm w/d
+  category: Cash & ATM
+- match: shell|exxon|bp#|chevron|circle k|speedway|marathon
+  category: Gas
+- match: aldi|kroger|safeway|trader joe|whole foods|publix|wegmans|lidl|heb\b
+  category: Groceries
+- match: starbucks|dunkin|coffee
+  category: Coffee Shops
+- match: comcast|xfinity|spectrum|verizon fios|at&t internet
+  category: Internet & Cable
+- match: netflix|spotify|hulu|disney\+|youtube premium|apple\.com/bill
+  category: Entertainment & Recreation
+- match: amazon|amzn|target|walmart|costco
+  category: Shopping
+- match: uber|lyft
+  category: Taxi & Ride Shares

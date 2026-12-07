@@ -1,0 +1,13 @@
+# Savings goals in dollars. Copy to config/goals.yaml.
+# deadline (YYYY-MM) makes a goal part of the plan check. account = part of an account's name whose live balance
+# counts toward the goal; otherwise `current` is used.
+- name: Emergency fund
+  target: 15000
+  deadline: 2027-12
+  account: Savings
+  priority: 1
+- name: New car
+  target: 8000
+  deadline: 2028-06
+  current: 1000
+  priority: 2
